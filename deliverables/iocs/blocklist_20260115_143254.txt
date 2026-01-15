@@ -1,0 +1,5 @@
+# Pattern-Sentry Malicious Domains
+# Generated: 2026-01-15T14:32:54.460680
+# Count: 1
+#
+add-fig.cc

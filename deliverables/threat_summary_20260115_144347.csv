@@ -1,0 +1,13 @@
+domain,threat_score,verdict,registrar,hosting,domain_age_days,line_redirect,line_account,vt_detections,vt_engines,shodan_ports,shodan_vulns,indicators
+add-fig.cc,100,MALICIOUS,Gname.com Pte. Ltd.,"Cloudflare, Inc.",1,YES,@j_H2rxCpNJ,,,,,Suspicious registrar: Gname.com Pte. Ltd.; Behind Cloudflare; Very new domain (1 days old)
+abc-def.cc,0,BENIGN,,,,NO,,,,,,
+buy-now.cc,0,BENIGN,,,,NO,,,,,,
+flx-pkg.cc,0,BENIGN,,,,NO,,,,,,
+get-app.cc,0,BENIGN,"GoDaddy.com, LLC",AWS Global Accelerator (GLOBAL),57,NO,,,,,,
+log-sec.cc,0,BENIGN,,,,NO,,,,,,
+new-acc.cc,0,BENIGN,,,,NO,,,,,,
+pay-now.cc,0,BENIGN,CommuniGal Communication Ltd.,Trellian Pty. Limited,341,NO,,,,,,
+pro-pkg.cc,0,BENIGN,,,,NO,,,,,,
+top-bet.cc,0,BENIGN,Hosting Concepts B.V. d/b/a Registrar.eu,Serverion BV,301,NO,,,,,,
+vip-app.cc,0,BENIGN,Namemart Limited,,432,NO,,,,,,
+win-box.cc,0,BENIGN,,,,NO,,,,,,

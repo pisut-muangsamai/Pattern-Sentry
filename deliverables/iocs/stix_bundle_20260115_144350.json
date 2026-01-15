@@ -1,0 +1,49 @@
+{
+  "type": "bundle",
+  "id": "bundle--c403c77f-3cf5-4b8f-9d18-8d5e01982ec9",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--35060dbe-dd66-4fc9-867e-28509733533c",
+      "created": "2026-01-15T14:43:50Z",
+      "modified": "2026-01-15T14:43:50Z",
+      "name": "Pattern-Sentry",
+      "identity_class": "tool"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c491bece-8c67-429f-8161-4b2268c281e1",
+      "created": "2026-01-15T14:43:50Z",
+      "modified": "2026-01-15T14:43:50Z",
+      "name": "Malicious domain: add-fig.cc",
+      "description": "Suspicious registrar: Gname.com Pte. Ltd.; Behind Cloudflare; Very new domain (1 days old)",
+      "pattern": "[domain-name:value = 'add-fig.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T14:43:50Z",
+      "labels": [
+        "malicious-activity",
+        "phishing"
+      ],
+      "confidence": 100,
+      "created_by_ref": "identity--35060dbe-dd66-4fc9-867e-28509733533c"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--a6c31674-3649-4268-b7f8-ea7f73c73175",
+      "value": "add-fig.cc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--07d08ba1-8161-414b-82f4-a0dba54503e3",
+      "created": "2026-01-15T14:43:50Z",
+      "modified": "2026-01-15T14:43:50Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--c491bece-8c67-429f-8161-4b2268c281e1",
+      "target_ref": "domain-name--a6c31674-3649-4268-b7f8-ea7f73c73175"
+    }
+  ]
+}

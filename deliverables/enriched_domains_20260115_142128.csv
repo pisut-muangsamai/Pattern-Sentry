@@ -1,0 +1,13 @@
+domain,confidence_score,registrar,creation_date,resolved_ips,asn_org,hosting_provider,malicious_indicators
+add-fig.cc,60,Gname.com Pte. Ltd.,2026-01-13T12:07:16+00:00,104.21.28.241; 172.67.147.231,"Cloudflare, Inc.","Cloudflare, Inc.",Suspicious registrar: Gname.com Pte. Ltd.; Behind Cloudflare; Very new domain (1 days old)
+abc-def.cc,0,,,[],,,[]
+flx-pkg.cc,0,,,[],,,[]
+pay-now.cc,0,CommuniGal Communication Ltd.,2025-02-07T09:03:02+00:00,103.224.212.210,Trellian Pty. Limited,TRELLIAN,[]
+get-app.cc,0,"GoDaddy.com, LLC",2025-11-18T19:50:57+00:00,3.33.130.190; 15.197.148.33,AWS Global Accelerator (GLOBAL),"Amazon.com, Inc.",[]
+new-acc.cc,0,,,[],,,[]
+log-sec.cc,0,,,[],,,[]
+buy-now.cc,0,,,[],,,[]
+win-box.cc,0,,,[],,,[]
+top-bet.cc,0,Hosting Concepts B.V. d/b/a Registrar.eu,2025-03-19T16:04:52+00:00,46.32.180.28,Serverion BV,Silverhill Group Holding LTD,[]
+vip-app.cc,0,Namemart Limited,2024-11-08T21:09:00+00:00,[],,,[]
+pro-pkg.cc,0,,,[],,,[]

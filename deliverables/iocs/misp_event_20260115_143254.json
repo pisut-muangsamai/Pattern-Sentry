@@ -1,0 +1,57 @@
+{
+  "Event": {
+    "info": "Pattern-Sentry Hunt Results",
+    "date": "2026-01-15",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "distribution": "0",
+    "Attribute": [
+      {
+        "type": "domain",
+        "category": "Network activity",
+        "value": "add-fig.cc",
+        "to_ids": true,
+        "comment": "Score: 100. Suspicious registrar: Gname.com Pte. Ltd.; Behind Cloudflare; Very new domain (1 days old)",
+        "Tag": [
+          {
+            "name": "tlp:red"
+          },
+          {
+            "name": "confidence:high"
+          },
+          {
+            "name": "target:line-messenger"
+          }
+        ]
+      },
+      {
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "104.21.28.241",
+        "to_ids": true,
+        "comment": "Resolved from add-fig.cc"
+      },
+      {
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "172.67.147.231",
+        "to_ids": true,
+        "comment": "Resolved from add-fig.cc"
+      },
+      {
+        "type": "text",
+        "category": "Attribution",
+        "value": "@xZ5BxChGLw",
+        "comment": "LINE account from redirect: add-fig.cc"
+      }
+    ],
+    "Tag": [
+      {
+        "name": "type:phishing"
+      },
+      {
+        "name": "tool:pattern-sentry"
+      }
+    ]
+  }
+}

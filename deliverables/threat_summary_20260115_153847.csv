@@ -1,0 +1,8 @@
+domain,threat_score,verdict,registrar,hosting,domain_age_days,line_redirect,line_account,vt_detections,vt_engines,shodan_ports,shodan_vulns,indicators
+add-fig.cc,40,LOW_CONFIDENCE,,,,YES,@tY4FZ4_DfQ,,,,,
+go.uih.co.th,0,BENIGN,THNIC,AWS CloudFront (GLOBAL),,NO,,,,,,
+logyou.uih.co.th,0,BENIGN,THNIC,"United Information Highway Co., Ltd",,NO,,,,,,
+maxioperation.uih.co.th,0,BENIGN,THNIC,"United Information Highway Co., Ltd",,NO,,,,,,
+portal.uih.co.th,0,BENIGN,THNIC,"BB BROADBAND CO., LTD.",,NO,,,,,,
+saleswiz.uih.co.th,0,BENIGN,THNIC,"United Information Highway Co., Ltd",,NO,,,,,,
+uih.co.th,0,BENIGN,THNIC,Incapsula Inc,,NO,,,,,,

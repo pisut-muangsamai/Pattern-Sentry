@@ -1,0 +1,3 @@
+domain,threat_score,verdict,registrar,hosting,domain_age_days,line_redirect,line_account,vt_detections,vt_engines,shodan_ports,shodan_vulns,indicators
+add-fig.cc,40,LOW_CONFIDENCE,,,,YES,@j_H2rxCpNJ,,,,,
+oaf-pipeline-cc-add-w9--bfqwza.herokuapp.com,0,BENIGN,,AWS EC2 (us-east-1),,NO,,,,,,

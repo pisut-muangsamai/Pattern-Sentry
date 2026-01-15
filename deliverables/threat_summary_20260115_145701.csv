@@ -1,0 +1,2 @@
+domain,threat_score,verdict,registrar,hosting,domain_age_days,line_redirect,line_account,vt_detections,vt_engines,shodan_ports,shodan_vulns,indicators
+add-fig.cc,100,MALICIOUS,Gname.com Pte. Ltd.,"Cloudflare, Inc.",1,YES,@tY4FZ4_DfQ,,,,,Suspicious registrar: Gname.com Pte. Ltd.; Behind Cloudflare; Very new domain (1 days old)
